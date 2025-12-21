@@ -15,7 +15,7 @@ const initialReviews = [
     },
     {
         title: "El ahorro es ridículo",
-        content: "El plan oficial de Google cuesta $240 al año ($20/mes). Aquí obtuve los mismos 2TB y Gemini Advanced por $29.99 anual. Literalmente me ahorré más de $200 en un instante.",
+        content: "El plan oficial de Google cuesta $240 al año. Aquí tengo lo mismo (2TB + Gemini Advanced) por solo $10. Me ahorré $230 dólares al instante. Es una locura.",
         author: "Sarah J.",
         role: "Arquitecta",
         icon: HardDrive,

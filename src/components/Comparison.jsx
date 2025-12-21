@@ -3,14 +3,13 @@ import { Section } from './ui/Section';
 import { Check, X } from 'lucide-react';
 
 export const Comparison = () => {
-    // Datos actualizados basados en la solicitud del usuario
+    // Datos actualizados con las "Power Features" (Veo 2, NotebookLM, etc.)
     const features = [
-        { name: 'Almacenamiento en la Nube', us: '2 TB', others: '200 GB', isText: true },
-        { name: 'IA integrada en Docs, Gmail y más', us: true, others: false },
-        { name: 'Ventana de Contexto (Memoria IA)', us: '1 millón de tokens', others: '128K tokens', isText: true },
-        { name: 'Créditos Mensuales de IA', us: '1.000 créditos', others: '200 créditos', isText: true },
-        { name: 'Funciones Premium (Meet y Calendar)', us: true, others: false },
-        { name: 'Límites de Tareas y Acceso', us: 'Expandido', others: 'Limitado', isText: true },
+        { name: 'Generación de Video IA', us: 'Whisk Animate (Veo 2)', others: 'No disponible', isText: true, highlight: true },
+        { name: 'Investigación y Estudio', us: 'NotebookLM (Fuentes Ilimitadas)', others: 'Básico', isText: true, highlight: true },
+        { name: 'Almacenamiento Google One', us: '2,000 GB (2 TB)', others: '15 GB', isText: true },
+        { name: 'Asistente en Workspace', us: 'Gemini en Docs, Gmail y Slides', others: 'No incluido', isText: true },
+        { name: 'Videollamadas Premium', us: 'Meet (Sin límites + IA)', others: 'Limitado', isText: true },
     ];
 
     const renderValue = (value, isText) => {
